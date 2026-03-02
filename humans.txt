@@ -1,0 +1,67 @@
+# humans.txt for electrical.six7.lk
+# Last updated: 2026-02-28
+
+/* TEAM */
+Owner: Six7 Electrical Services
+Location: Colombo, Sri Lanka
+Contact: https://electrical.six7.lk/contact
+Email: info@electrical.six7.lk
+Phone: +94 (0) XX XXX XXXX
+
+/* SITE */
+Standards: HTML5, CSS3, JavaScript
+Components: Apache, PHP
+CMS: Custom Built
+Frameworks: Bootstrap 5
+Analytics: Google Analytics 4
+Search Console: Google Search Console, Bing Webmaster Tools
+
+/* THANKS */
+Thanks to all our customers in Sri Lanka for their continued support.
+Special thanks to our team of licensed electricians and engineers.
+
+/* UPDATES */
+Last site update: 2026-02-28
+Content updated: 2026-02-28
+Sitemap generated: 2026-02-28
+
+/* SEO */
+Primary Keywords: 
+- Electrical services Sri Lanka
+- Electrician Colombo
+- Solar panel installation Sri Lanka
+- EV charging station installation
+- Smart home automation
+- Commercial electrical services
+- Emergency electrician
+- Home rewiring services
+
+/* SOCIAL */
+Facebook: https://facebook.com/six7electrical
+Instagram: https://instagram.com/six7electrical
+LinkedIn: https://linkedin.com/company/six7-electrical
+YouTube: https://youtube.com/@six7electrical
+
+/* OFFICE HOURS */
+Monday - Friday: 8:00 AM - 6:00 PM
+Saturday: 9:00 AM - 4:00 PM
+Sunday: Closed (Emergency service only)
+24/7 Emergency: +94 (0) XX XXX XXXX
+
+/* SERVICE AREAS */
+- Colombo
+- Colombo 2
+- Colombo 3
+- Colombo 4
+- Colombo 5
+- Colombo 7
+- Battaramulla
+- Rajagiriya
+- Nugegoda
+- Dehiwala
+- Mount Lavinia
+- Moratuwa
+- Kesbewa
+- Maharagama
+- Kaduwela
++ All areas in Western Province

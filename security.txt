@@ -1,0 +1,28 @@
+# Security contact information for electrical.six7.lk
+# Last updated: 2026-02-28
+
+# Contact information for security researchers
+Contact: mailto:security@electrical.six7.lk
+Contact: https://electrical.six7.lk/security-report
+
+# Encryption (optional but recommended)
+Encryption: https://electrical.six7.lk/pgp-key.txt
+
+# Preferred languages for security reports
+Preferred-Languages: en, si
+
+# Policy location
+Policy: https://electrical.six7.lk/security-policy
+Policy: https://electrical.six7.lk/privacy
+
+# Hiring
+Hiring: https://electrical.six7.lk/careers
+
+# Acknowledgements
+Acknowledgments: https://electrical.six7.lk/security-acknowledgements
+
+# Expiry date (ISO 8601 format)
+Expires: 2027-02-28T23:59:59.000Z
+
+# Canonical URL
+Canonical: https://electrical.six7.lk/.well-known/security.txt

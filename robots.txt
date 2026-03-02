@@ -1,0 +1,47 @@
+# robots.txt for electrical.six7.lk - Block Pricing Only
+# Last updated: 2026-03-02
+
+# ----------------------------------------
+# ALLOW EVERYTHING EXCEPT PRICING
+# ----------------------------------------
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /areas
+Allow: /blog/
+Allow: /commercial
+Allow: /contact
+Allow: /emergency
+Allow: /reviews
+Allow: /services/
+Allow: /services/ev-charging
+Allow: /services/smart-home
+Allow: /services/solar
+Allow: /services/wiring
+Allow: /privacy
+Allow: /sitemap.xml
+Allow: /images/
+Allow: /css/
+Allow: /js/
+
+# Block only the pricing page
+Disallow: /pricing
+Disallow: /pricing/
+Disallow: /pricing.html
+Disallow: /pricing.php
+
+# ----------------------------------------
+# SITEMAP
+# ----------------------------------------
+Sitemap: https://electrical.six7.lk/sitemap.xml
+
+# ----------------------------------------
+# HOST
+# ----------------------------------------
+Host: https://electrical.six7.lk
+
+# ----------------------------------------
+# END OF robots.txt
+# Last updated: 2026-03-02
+# Only the pricing page is blocked from search engines
+# ----------------------------------------
